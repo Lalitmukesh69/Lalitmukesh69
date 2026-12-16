@@ -1,6 +1,6 @@
 # Hi, I'm Lalit 👋
 
-Software Engineer and Full Stack Developer from Berlin.
+Software Engineer and Full Stack Developer from India.
 
 I enjoy building web applications, AI-Agents products, automations, and open-source projects. Currently exploring AI agents, product development, and digital businesses.
 
@@ -10,3 +10,5 @@ I enjoy building web applications, AI-Agents products, automations, and open-sou
 - 🎮 Minecraft player & curious builder
 
 🌐 Portfolio: https://lm3.tech
+
+Currently looking for a job

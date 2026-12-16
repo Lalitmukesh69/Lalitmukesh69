@@ -7,7 +7,6 @@ I enjoy building web applications, AI-Agents products, automations, and open-sou
 - 🚀 Building software that solves real problems
 - 🤖 Interested in AI, data, and automation
 - 🌱 Always learning and experimenting
-- 🎮 Minecraft player & curious builder
 
 🌐 Portfolio: https://lm3.tech
 
